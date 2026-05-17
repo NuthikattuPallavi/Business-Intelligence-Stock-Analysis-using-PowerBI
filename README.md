@@ -32,3 +32,5 @@ Future Enhancements
 Advanced ML prediction modelsReal-time alert system
 Portfolio management features
 Cloud deployment support
+Author
+N.Pallavi
